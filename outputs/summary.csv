@@ -1,0 +1,7 @@
+image,verdict,faults
+test_01.png,NOT OK,Washer and nut on output gear [missing]
+test_02.png,OK,
+test_03.png,OK,
+test_04.png,NOT OK,Circlip on idler gear [missing]
+test_05.png,OK,
+test_06.png,NOT OK,Middle (idler) gear [missing]; Circlip on idler gear [missing]
